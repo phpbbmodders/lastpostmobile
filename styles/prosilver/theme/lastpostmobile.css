@@ -25,6 +25,11 @@ ul.topiclist.forums dl.lastpostmobile dt {
 	overflow-wrap: anywhere; /* Keep long unbroken titles and names in the row */
 }
 
+ul.topiclist.forums li.row dl.lastpostmobile .list-inner {
+	min-height: 0;
+	margin: 0; /* phpBB 4.0 still reserves space here for columns it hides */
+}
+
 li.row .lastpostmobile strong {
 	font-weight: bold;
 	color: inherit;
