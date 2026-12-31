@@ -7,7 +7,7 @@
 #}
 {% if not S_IS_BOT and not forumrow.S_IS_LINK and forumrow.LAST_POST_TIME_RFC3339 %}
 	<dl class="row-item lastpostmobile responsive-show"><dt><div class="list-inner">
-		<strong>{{ lang('LAST_POST') }}{{ lang('COLON') }}</strong>
+		<strong>{{ lang('LAST_POST') ~ lang('COLON') }}</strong>
 		{% if forumrow.S_DISPLAY_SUBJECT %}
 			<a href="{{ forumrow.U_LAST_POST }}" title="{{ forumrow.LAST_POST_SUBJECT }}" class="lastsubject">{{ forumrow.LAST_POST_SUBJECT_TRUNCATED }}</a>
 		{% endif %}
