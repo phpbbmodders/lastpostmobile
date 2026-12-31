@@ -2,11 +2,11 @@
 
 [![Tests](https://github.com/phpbbmodders/lastpostmobile/actions/workflows/tests.yml/badge.svg)](https://github.com/phpbbmodders/lastpostmobile/actions/workflows/tests.yml) [![Lint](https://github.com/phpbbmodders/lastpostmobile/actions/workflows/lint.yml/badge.svg)](https://github.com/phpbbmodders/lastpostmobile/actions/workflows/lint.yml)
 
-Shows each forum's last post on the board index and forum lists on phone-sized screens, where prosilver hides it.
+Shows each forum's last post on the board index and forum lists on small screens, where prosilver hides it.
 
 ## Features
 
-- At 550px wide and below, where prosilver hides the Last post column, each forum row gets a line under it with the last post's subject, author and time, linking to the post.
+- On phones and small tablets, where prosilver hides the Last post column (700px wide and below on phpBB 3.3, 750px on phpBB 4.0), each forum row gets a line under it with the last post's subject, author and time, linking to the post.
 - Works on the board index and on subforum lists.
 - Nothing changes on wider screens.
 - No settings, permissions or database changes.
@@ -14,9 +14,9 @@ Shows each forum's last post on the board index and forum lists on phone-sized s
 
 ## Screenshots
 
-<a href="docs/images/screenshots/lastpostmobile-index-phone.png"><img src="docs/images/screenshots/lastpostmobile-index-phone.png" alt="Two forums on a phone-sized screen, each with a last post line under its name" width="390" height="242"></a>
+<a href="docs/images/screenshots/lastpostmobile-index-phone.png"><img src="docs/images/screenshots/lastpostmobile-index-phone.png" alt="Two forums on a phone-sized screen, each with a last post line under its name" width="390" height="238"></a>
 
-<a href="docs/images/screenshots/lastpostmobile-subforums-phone.png"><img src="docs/images/screenshots/lastpostmobile-subforums-phone.png" alt="A subforum on a phone-sized screen, with its last post line" width="390" height="132"></a>
+<a href="docs/images/screenshots/lastpostmobile-subforums-phone.png"><img src="docs/images/screenshots/lastpostmobile-subforums-phone.png" alt="A subforum on a phone-sized screen, with its last post line" width="390" height="130"></a>
 
 More, with captions: [all screenshots](docs/images/screenshots/README.md).
 

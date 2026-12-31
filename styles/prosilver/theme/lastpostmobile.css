@@ -2,34 +2,35 @@
  *
  * Last Post on Mobile extension for the phpBB Forum Software package
  *
- * Shows the forum list's last post line at the width where prosilver hides
- * the Last post column (see prosilver responsive.css). The line uses the
- * forum row's own dl.row-item markup, so its font size and indent come from
- * the style; only the spacing is set here.
+ * Hides the forum list's last post line until phpBB's responsive-show class
+ * shows it, at the widths where prosilver hides the Last post column (see
+ * prosilver responsive.css). The line uses the forum row's own dl.row-item
+ * markup, so its font size and indent come from the style; only the spacing
+ * and line breaks are set here.
  *
  * @copyright (c) 2026, phpBB Modders, https://www.phpbbmodders.com/
  * @license GNU General Public License, version 2 (GPL-2.0)
  *
  */
 
-dl.lastpostmobile {
+ul.topiclist.forums li.row dl.lastpostmobile {
 	display: none;
+	overflow: hidden; /* Contain the floated dt */
+	margin-top: 0;
+	padding-bottom: 4px;
 }
 
-@media (max-width: 550px) {
-	ul.topiclist.forums li.row dl.lastpostmobile {
-		display: block;
-		overflow: hidden; /* Contain the floated dt */
-		margin-top: 0;
-		padding-bottom: 4px;
-	}
+ul.topiclist.forums dl.lastpostmobile dt {
+	min-height: 0;
+	overflow-wrap: anywhere; /* Keep long unbroken titles and names in the row */
+}
 
-	ul.topiclist.forums dl.lastpostmobile dt {
-		min-height: 0;
-	}
+ul.topiclist.forums li.row dl.lastpostmobile .list-inner {
+	min-height: 0;
+	margin: 0; /* phpBB 4.0 still reserves space here for columns it hides */
+}
 
-	li.row .lastpostmobile strong {
-		font-weight: bold;
-		color: inherit;
-	}
+li.row .lastpostmobile strong {
+	font-weight: bold;
+	color: inherit;
 }
