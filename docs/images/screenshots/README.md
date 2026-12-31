@@ -6,13 +6,13 @@ Screenshots of Last Post on Mobile 1.0.0-dev on phpBB 3.3.20 with the prosilver 
 
 At 700px wide and below (750px on phpBB 4.0), prosilver hides the Last post column. Each forum gets a line under its name instead: the last post's subject, its author and its time. The subject and the time both link to the post.
 
-<a href="lastpostmobile-index-phone.png"><img src="lastpostmobile-index-phone.png" alt="Two forums on a phone-sized screen, each with a line reading Last post, the post subject, by, the author and the time" width="390" height="242"></a>
+<a href="lastpostmobile-index-phone.png"><img src="lastpostmobile-index-phone.png" alt="Two forums on a phone-sized screen, each with a line reading Last post, the post subject, by, the author and the time" width="390" height="238"></a>
 
 ## Subforums on a phone
 
 Subforum lists on a forum page get the same line.
 
-<a href="lastpostmobile-subforums-phone.png"><img src="lastpostmobile-subforums-phone.png" alt="The Member Projects subforum on a phone-sized screen, with its last post line" width="390" height="132"></a>
+<a href="lastpostmobile-subforums-phone.png"><img src="lastpostmobile-subforums-phone.png" alt="The Member Projects subforum on a phone-sized screen, with its last post line" width="390" height="130"></a>
 
 ## On a desktop
 

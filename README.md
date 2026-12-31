@@ -14,9 +14,9 @@ Shows each forum's last post on the board index and forum lists on small screens
 
 ## Screenshots
 
-<a href="docs/images/screenshots/lastpostmobile-index-phone.png"><img src="docs/images/screenshots/lastpostmobile-index-phone.png" alt="Two forums on a phone-sized screen, each with a last post line under its name" width="390" height="242"></a>
+<a href="docs/images/screenshots/lastpostmobile-index-phone.png"><img src="docs/images/screenshots/lastpostmobile-index-phone.png" alt="Two forums on a phone-sized screen, each with a last post line under its name" width="390" height="238"></a>
 
-<a href="docs/images/screenshots/lastpostmobile-subforums-phone.png"><img src="docs/images/screenshots/lastpostmobile-subforums-phone.png" alt="A subforum on a phone-sized screen, with its last post line" width="390" height="132"></a>
+<a href="docs/images/screenshots/lastpostmobile-subforums-phone.png"><img src="docs/images/screenshots/lastpostmobile-subforums-phone.png" alt="A subforum on a phone-sized screen, with its last post line" width="390" height="130"></a>
 
 More, with captions: [all screenshots](docs/images/screenshots/README.md).
 
