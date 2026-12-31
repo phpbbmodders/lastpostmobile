@@ -8,6 +8,12 @@ At 700px wide and below (750px on phpBB 4.0), prosilver hides the Last post colu
 
 <a href="lastpostmobile-index-phone.png"><img src="lastpostmobile-index-phone.png" alt="Two forums on a phone-sized screen, each with a line reading Last post, the post subject, by, the author and the time" width="390" height="238"></a>
 
+## Board index on a small tablet
+
+The same line on a window 650px wide.
+
+<a href="lastpostmobile-index-tablet.png"><img src="lastpostmobile-index-tablet.png" alt="The same forums at a small tablet's width, each with a last post line under its name" width="650" height="212"></a>
+
 ## Subforums on a phone
 
 Subforum lists on a forum page get the same line.
