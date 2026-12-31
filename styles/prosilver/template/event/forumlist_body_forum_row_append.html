@@ -1,12 +1,12 @@
 {#
-	Last post line for phone-sized screens. prosilver hides the forum list's
-	Last post column at 550px and below; lastpostmobile.css shows this line
-	only at those widths. Forum links and redirects have no last post. The
+	Last post line for small screens. phpBB's responsive-show class shows it at
+	the widths where prosilver hides the forum list's Last post column, which
+	differ between phpBB versions. Forum links have no last post. The
 	dl.row-item > dt > .list-inner wrapper gives the line the forum title's own
 	font size and indent on each phpBB version.
 #}
 {% if not S_IS_BOT and not forumrow.S_IS_LINK and forumrow.LAST_POST_TIME_RFC3339 %}
-	<dl class="row-item lastpostmobile"><dt><div class="list-inner">
+	<dl class="row-item lastpostmobile responsive-show"><dt><div class="list-inner">
 		<strong>{{ lang('LAST_POST') }}{{ lang('COLON') }}</strong>
 		{% if forumrow.S_DISPLAY_SUBJECT %}
 			<a href="{{ forumrow.U_LAST_POST }}" title="{{ forumrow.LAST_POST_SUBJECT }}" class="lastsubject">{{ forumrow.LAST_POST_SUBJECT_TRUNCATED }}</a>
